@@ -40,4 +40,4 @@ function square(n){
 |りんご|飛行機|
 
 ### 診断結果
-[こちら](Results)
+[診断結果の一覧はこちら](Results)
