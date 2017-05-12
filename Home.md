@@ -39,3 +39,5 @@ function square(n){
 |バナナ|車|
 |りんご|飛行機|
 
+### 診断結果
+[こちら](Results)
