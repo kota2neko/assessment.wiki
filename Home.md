@@ -27,6 +27,13 @@ Chrome でしか動作しません。
 
 [ニコニコ動画](http://www.nicovideo.jp)
 
+```
+function square(n){
+   return n * n;
+}
+```
+
+
 |果物|乗り物|
 |----|----|
 |バナナ|車|
